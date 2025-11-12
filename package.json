@@ -1,0 +1,12 @@
+{
+  "name": "mongodb-crud-example",
+  "version": "1.0.0",
+  "description": "A simple Node.js MongoDB CRUD example",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.6.0"
+  }
+}
